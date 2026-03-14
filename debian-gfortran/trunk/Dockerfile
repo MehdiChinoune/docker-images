@@ -1,10 +1,10 @@
-FROM debian:experimental AS builder
+FROM debian:testing AS builder
 
 # Install Openblas, git, python3, cmake, make, wget and xz-utils
 RUN apt update \
     && apt dist-upgrade -y \
-    && apt install -t experimental -y --no-install-recommends gfortran-16 \
-       libopenblas-dev git libcurl3t64-gnutls ca-certificates python3 cmake make \
+    && apt install -y --no-install-recommends gfortran-16 \
+       libopenblas-dev git ca-certificates python3 cmake make \
        ninja-build m4 wget xz-utils zlib1g-dev libaec-dev \
     && apt clean \
     && rm -rf /var/lib/apt/lists /var/cache/apt
