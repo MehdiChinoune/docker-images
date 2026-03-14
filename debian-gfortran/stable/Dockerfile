@@ -10,7 +10,7 @@ RUN apt update \
 
 # Set default compilers
 # ENV CC=gcc-14 FC=gfortran-14
-ENV HDF5_VER=2.0.0
+ENV HDF5_VER=2.1.0
 
 # Clone and Build pFUnit
 RUN git clone --recursive --depth=1 --single-branch --branch main https://github.com/Goddard-Fortran-Ecosystem/pFUnit  \
