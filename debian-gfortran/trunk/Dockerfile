@@ -14,7 +14,7 @@ RUN apt update \
 ENV CC=/usr/lib/gcc-snapshot/bin/gcc \
     FC=/usr/lib/gcc-snapshot/bin/gfortran \
     LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/usr/lib/gcc-snapshot/lib
-ENV HDF5_VER=2.2.0
+ENV HDF5_VER=2.3.0
 
 # Clone and Build pFUnit
 RUN git clone --recursive --depth=1 --single-branch --branch main https://github.com/Goddard-Fortran-Ecosystem/pFUnit  \
